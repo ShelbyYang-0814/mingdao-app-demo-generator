@@ -1,0 +1,30 @@
+# 明道云 Demo 录制引擎
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# 录制产物（不入库）
+*/raw/
+*/audio/
+*/clips/
+*/bg_preamp.mp3
+*/mixed.mp3
+*.mp4
+*.webm
+
+# Python venv
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# 凭证（绝对不能入库）
+LOGIN_PHONE
+LOGIN_PASSWORD
+*.env
+
+# docs 参考文件（非本项目产出）
+docs/web-app-demo-recorder参考规范.md
